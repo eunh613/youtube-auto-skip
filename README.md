@@ -5,20 +5,19 @@
 <h1 align="center">YouTube Auto Skip</h1>
 
 <p align="center">
-  <b>유튜브 <u>동영상 창 안</u>에 재생되는 광고의 “건너뛰기” 버튼이 뜨는 순간, 자동으로 눌러 주는 무료 도구</b><br>
-  PC Chrome 확장 프로그램 (v1.0.6 · Windows / macOS)
+  <b>유튜브 <u>동영상 창 안</u>에 재생되는 광고의 “건너뛰기” 버튼이 뜨는 순간, 자동으로 눌러 주는 무료 크롬 확장 프로그램</b><br>
+  PC Chrome 전용 (v1.0.6 · Windows / macOS)
 </p>
 
 <p align="center">
-  <b>무료 (0원)</b> · <b>100% 내 브라우저 안에서만 동작</b> · <b>데이터 수집 0%</b> · <b>회원가입·결제 없음</b> · <b>마이크 미사용 (v1.0.6)</b>
+  <b>무료 (0원)</b> · <b>100% 내 브라우저 안에서만 동작</b> · <b>데이터 수집 0%</b> · <b>회원가입·결제 없음</b> · <b>마이크 미사용</b>
 </p>
 
 <p align="center">
   <a href="#download"><b>⬇️ 다운로드</b></a> ·
-  <a href="#install-chrome"><b>⚡ PC Chrome 설치 4단계</b></a> ·
-  <a href="#privacy"><b>🔒 개인정보·안전</b></a> ·
-  <a href="#changelog"><b>📝 변경 기록</b></a> ·
-  <a href="#honest"><b>💬 정직한 안내</b></a>
+  <a href="#install"><b>🚀 설치 4단계</b></a> ·
+  <a href="#troubleshooting"><b>🩹 자주 막히는 문제 TOP 4</b></a> ·
+  <a href="#privacy"><b>🔒 개인정보</b></a>
 </p>
 
 ---
@@ -26,109 +25,98 @@
 <a id="download"></a>
 ## ⬇️ 다운로드
 
-| 쓰는 기기 | 받을 파일 | 크기 | 바로 받기 |
-|---|---|---|---|
-| 💻 **PC Chrome · Edge** (Windows / macOS) | `youtube-auto-skip-v1.0.6-free.zip` | 40,221 bytes (약 39 KB) | **[⬇️ 다운로드](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip)** |
-| 📦 전체 릴리스 목록 | 모든 버전과 파일 | — | **[Releases → v1.0.6](https://github.com/eunh613/youtube-auto-skip/releases/latest)** |
+| 받을 파일 | 크기 | 바로 받기 |
+|---|---:|---|
+| **`youtube-auto-skip-v1.0.6-free.zip`** (PC Chrome) | 37,510 bytes (약 37 KB) | **[⬇️ 다운로드](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip)** |
 
-> 💡 PC Chrome용 zip 안에는 실행 파일 10개와 설치 안내서(`INSTALL_GUIDE.md`)가 들어 있어요. 받는 대로 압축만 풀면 끝!
-> 이 확장은 **PC Chrome(또는 Edge) 전용**이에요.
+> 💡 zip 안에는 실행 파일 10개와 설치 안내서(`INSTALL_GUIDE.md`)가 들어 있어요. 압축만 풀면 끝!
+> 모든 버전은 **[Releases](https://github.com/eunh613/youtube-auto-skip/releases/latest)** 에서 볼 수 있어요.
 
 ---
 
-## ✨ 한눈에 보기
+## ✨ 미리 보기
 
 <img src="assets/overview-1280x800.png" alt="YouTube Auto Skip v1.0.6 기능 한눈에 보기 — 팝업 미리보기와 동작 3단계" width="880">
 
-<p align="center"><sub>※ 위 그림은 기능을 소개하려고 만든 <b>디자인 그래픽(목업)</b>이며, 실제 화면 캡처가 아닙니다. 실제 팝업도 같은 구성(자동 스킵 스위치 · 상태 · 오늘/누적 스킵 · 초기화)이에요.</sub></p>
+<p align="center"><sub>※ 위 그림은 기능 소개용 <b>디자인 그래픽(목업)</b>이며 실제 화면 캡처가 아니에요. 실제 팝업도 같은 구성(자동 스킵 스위치 · 상태 · 오늘 스킵 / 누적 스킵 · 초기화)이에요.</sub></p>
 
-### 무엇을 해 주나요?
-
-- ▶️ **동영상 창 안**의 프리롤·미드롤 광고에 **“건너뛰기(Skip)” 버튼이 실제로 누를 수 있게 뜨는 순간** 자동으로 눌러요.
-- 🚫 **배너 광고·옆에 뜨는 광고·피드 광고는 전혀 건드리지 않아요.** 오직 동영상 플레이어 안의 스킵 버튼만 눌러요.
-- 🔢 “눌렀다”는 이유만으로 횟수를 올리지 않고, **실제로 광고가 넘어갔는지 확인된 경우에만** `오늘 스킵`이 1 올라가요.
-- ⏸️ 영상이 **일시정지 중일 때는 누르지 않아요.** “5초 후 건너뛰기”처럼 **카운트다운 중인 버튼은 절대 누르지 않아요.**
-- 🔁 광고 하나마다 **최대 3번**까지 시도하고, 반응이 없으면 멈추고 직접 누르라고 알려 줘요.
-- 🙈 화면에 덧씌우는 배지·팝업·토스트가 **없어요.** (v1.0.6에서 왼쪽 아래 상태 배지도 없앴어요 — 상태는 툴바 아이콘을 눌러 확인)
+- ▶️ **동영상 창 안**의 광고에 **“건너뛰기(Skip)” 버튼이 실제로 누를 수 있게 뜨는 순간** 자동으로 눌러요.
+- 🚫 **배너 광고·옆 광고·피드 광고는 전혀 건드리지 않아요.** 오직 동영상 플레이어 안의 스킵 버튼만 눌러요.
+- ⏸️ 영상이 일시정지 중일 때, 또는 카운트다운 중인 버튼은 누르지 않아요.
+- 🔢 실제로 광고가 넘어갔는지 확인된 경우에만 `오늘 스킵` 횟수가 1 올라가요.
 
 ---
 
-<a id="install-chrome"></a>
-## ⚡ PC Chrome 설치 (4단계, 30초)
+<a id="install"></a>
+## 🚀 설치 4단계
 
-준비물: **Chrome(또는 Edge)** 브라우저 · `youtube-auto-skip-v1.0.6-free.zip` 파일 하나.
+**준비물**: 크롬 브라우저 + `youtube-auto-skip-v1.0.6-free.zip` 파일 하나
 
-1️⃣ **압축 풀기** — `youtube-auto-skip-v1.0.6-free.zip` 우클릭 → “압축 풀기” → `youtube-auto-skip` 폴더가 생겨요.
-   *(이 폴더는 나중에 옮기거나 지우지 마세요. 크롬이 이 폴더를 계속 읽어요!)*
+1. **zip 압축 풀기**
+   받은 `youtube-auto-skip-v1.0.6-free.zip`을 우클릭 → **압축 풀기**.
+   zip 파일이 아니라 **풀린 `youtube-auto-skip` 폴더**가 생겨요.
+   ⚠️ 나중에 지우지 않는 위치(문서 폴더 등)에 보관하세요!
 
-2️⃣ **확장 페이지 열기** — 크롬 주소창에 `chrome://extensions` 입력 후 엔터. (엣지는 `edge://extensions`)
+2. **확장 페이지 열기**
+   크롬 주소창에 `chrome://extensions` 입력 → 엔터 →
+   오른쪽 위 **개발자 모드** 켜기.
 
-3️⃣ **불러오기** — 오른쪽 위 **개발자 모드** 켜기 → 왼쪽 위 **압축해제된 확장 프로그램을 로드합니다** → 압축 푼 `youtube-auto-skip` 폴더 선택.
+3. **확장 프로그램 불러오기**
+   왼쪽 위 **압축해제된 확장 프로그램을 로드합니다** 클릭 →
+   풀린 **`youtube-auto-skip` 폴더** 선택.
 
-4️⃣ **유튜브 새로고침** — 유튜브 탭에서 **F5** (맥: ⌘+R). 툴바의 퍼즐 아이콘 🧩 → 고정 📌 → **YouTube Auto Skip 아이콘**을 누르면
-   스위치 **동영상 광고 스킵 버튼 뜨면 자동 클릭**이 켜짐(빨간색), 상태가 **자동 스킵 켜짐**인지 확인! 끝 🎉
+4. **유튜브 새로고침**
+   열려 있는 유튜브 탭에서 **F5** (맥: ⌘+R) → 끝! 🎉
 
-> 📖 자세한 설명·자주 묻는 질문·영어 안내는 **[`INSTALL_GUIDE.md`](INSTALL_GUIDE.md)** 에 정리해 두었어요.
+> 📖 같은 내용을 `INSTALL_GUIDE.md`에도 정리해 두었어요.
+
+---
+
+<a id="troubleshooting"></a>
+## 🩹 자주 막히는 문제 TOP 4
+
+**1. 광고를 넘길 때 위에 `started debugging this browser` 막대가 잠깐 떠요.**
+정상이에요. 스킵 버튼에 **진짜 클릭**을 보내는 순간에만 약 **0.4~0.6초** 떴다가 자동으로 사라져요. 외부로 보내는 데이터는 없어요.
+
+**2. 설치했는데 광고가 안 넘어가요.**
+설치 전에 열어 둔 유튜브 탭은 **F5 새로고침**을 해야 적용돼요. `chrome://extensions`에서 확장이 켜져 있는지도 확인해 주세요.
+
+**3. 압축 푼 폴더를 지워도 되나요?**
+안 돼요! 지우면 확장이 꺼져요. (바탕화면 대신 문서 폴더 등에 옮긴 뒤 로드하세요.)
+
+**4. 크롬을 켤 때 “개발자 모드 확장 프로그램 사용 중지” 창이 떠요.**
+스토어 밖 확장이라 뜨는 기본 안내예요. **`취소`(또는 유지)**를 누르면 계속 쓸 수 있어요.
 
 ---
 
 <a id="privacy"></a>
-## 🔒 개인정보와 안전 (정직한 안내)
+## 🔒 개인정보와 안전
 
-- **데이터 수집 0%** — 외부 서버, 분석 도구, 추적, 광고 SDK가 **전혀 없어요.** 어디로도 정보를 보내지 않아요.
-- **저장하는 것은 딱 두 가지**, 내 브라우저 안(`chrome.storage`)에만:
-  ① 자동 스킵 켜기/끄기(와 확장 기본 동작값) ② 오늘/누적 스킵 횟수(날짜 포함)
-- **마이크 미사용** — v1.0.6은 **자동 스킵만** 사용해요. 마이크 권한을 요청하지 않고, 로그인·회원가입도 없어요.
-- **요청하는 권한은 3개뿐** — `storage`(설정·횟수 저장), `debugger`(진짜 마우스 클릭), `https://www.youtube.com/*`(유튜브에서만 동작)
-- **`chrome.debugger`를 왜 쓰나요?** — 유튜브는 자바스크립트가 보내는 “가짜 클릭”을 무시해요. 그래서 스킵 버튼이 **화면에 보이는 아주 짧은 순간에만** 크롬 기본 디버거를 붙여, 스킵 버튼의 바로 그 좌표에 **진짜 마우스 클릭을 한 번** 보내고 **바로 떼어요.** (문제가 생겨도 최대 3초 안에 자동 해제)
+- **데이터 수집 0%** — 외부 서버·분석 도구·추적·광고 SDK가 전혀 없어요. 어디로도 정보를 보내지 않아요.
+- **저장하는 것은 딱 두 가지**, 내 브라우저 안(`chrome.storage`)에만: ① 자동 스킵 켜기/끄기 ② 오늘/누적 스킵 횟수
+- **마이크 미사용** — 자동 스킵만 사용해요. 마이크 권한을 요청하지 않고, 로그인·회원가입도 없어요.
+- **`chrome.debugger`를 쓰는 이유** — 유튜브는 자바스크립트가 보내는 “가짜 클릭”을 무시해요. 그래서 스킵 버튼이 화면에 보이는 아주 짧은 순간에만 크롬 기본 디버거를 붙여 **진짜 마우스 클릭 한 번**을 보내고 바로 떼어요. (문제가 생겨도 최대 3초 안에 자동 해제)
   - 이때 확인하는 것은 **스킵 버튼의 위치뿐**이고, 페이지 내용·비밀번호·쿠키·방문 기록은 읽지 않아요.
-  - 그 짧은 순간 크롬 맨 위에 **“⋯ started debugging this browser”** 안내 막대가 **약 0.4~0.6초** 나타났다가 사라져요. **정상 동작 표시**예요!
-- **동작 범위** — 유튜브 **동영상 창 안에서 재생되는 광고의 스킵 버튼만** 눌러요. 배너·주변 광고는 건드리지 않아요.
+- **동작 범위** — 유튜브 **동영상 창 안에서 재생되는 광고의 스킵 버튼만** 눌러요.
 
 ---
 
-## 🛠️ 어떻게 동작하나요? (PC Chrome v1.0.6)
-
-1. **광고 감지** — 동영상 플레이어(`#movie_player`)에 광고 표시 상태(`.ad-showing`)가 붙으면 **그 창 안에서만** 스킵 버튼을 찾아요. (DOM 변경 감시 + 400ms 폴링)
-2. **정말 누를 수 있는 버튼인지 확인** — 버튼과 그 조상 요소가 숨겨져 있지 않은지, 크기·`pointer-events`·카운트다운 표시·비활성(`disabled`) 여부를 확인해요. 영상이 일시정지 중이면 기다려요.
-3. **먼저 붙이고 → 다시 재고 → 확인하고 → 누른다** — 디버거를 붙인 뒤(안내 막대가 자리를 잡도록 120ms + 화면 갱신 2번 기다림) 버튼 좌표를 **새로 재고**, `document.elementFromPoint`로 그 좌표가 **정말 스킵 버튼인지** 확인한 다음에만 클릭해요. 영상(`<video>`)은 어떤 경우에도 클릭하지 않아요.
-4. **확인 후에만 카운트** — 클릭 후 250 / 600 / 1000ms 시점에 실제로 광고가 넘어갔는지 확인된 경우에만 `오늘 스킵`을 1 올려요.
-5. **자가 복구** — 클릭 중에 영상이 멈추면 스스로 재생을 다시 켜요. 버튼이 가려져 있으면 일반 클릭 → 광고 끝으로 넘기기(보조) 순서로 시도하고, 광고당 3번까지 시도 후에는 멈추고 알려 줘요.
-6. **팝업은 초깔끔 미니멀** — ① 자동 스킵 스위치 ② 상태(점·제목·설명) ③ 오늘 스킵 / 누적 스킵 ④ 작은 `초기화` 글자 버튼. 그게 다예요.
-
----
-
-<a id="honest"></a>
-## 💬 정직한 안내 (검증 범위와 한계)
-
-- ✅ **PC Chrome v1.0.6**: 클릭·확인·자가 복구 엔진(v1.0.4)은 **실제 Chrome에서 동작이 확인**되었어요. v1.0.5는 팝업 정리, v1.0.6은 하단 상태 배지 제거만 바뀌었어요(동작 엔진 그대로). v1.0.6의 실행 파일은 매니페스트·문법 검사·패키지 무결성(`zipfile.testzip()`), 원본 소스와 바이트 단위 일치를 확인했어요.
-- ⚠️ **유튜브가 플레이어 구조를 크게 바꾸면** 잠시 동작하지 않을 수 있어요. 그때는 다음 업데이트를 기다려 주세요.
-- ℹ️ **스킵 버튼이 없는(건너뛸 수 없는) 광고**는 어쩔 수 없이 끝까지 재생돼요.
-- ℹ️ **크롬 웹스토어에 등록하지 않은(압축해제) 확장**이에요. 그래서 크롬을 새로 켤 때 “개발자 모드 확장 프로그램 사용 중지” 안내가 뜰 수 있는데, **“취소/유지”**를 누르면 그대로 쓸 수 있어요.
-- ℹ️ **PC Chrome(또는 Edge) 데스크톱 브라우저 전용이에요.**
-- ℹ️ 이 프로젝트는 YouTube·Google과 아무런 관련이 없는 **비공식 도구**예요. YouTube는 Google LLC의 상표예요.
-- 🔧 **도움 요청**: 동작이 이상하면 [Issues](https://github.com/eunh613/youtube-auto-skip/issues)에 기기·브라우저·상황을 적어 주세요.
-
----
-
-<a id="changelog"></a>
 ## 📝 변경 기록
 
-### PC Chrome 확장 — v1.0.6 (이번 배포본)
+### v1.0.6 (이번 배포본)
 
-- **유튜브 왼쪽 아래 상태 배지(`자동 스킵 · 켜짐`) 제거** — 예전에 저장된 “배지 표시” 값이 남아 있어도 이제 표시되지 않아요.
-- 팝업은 그대로 초깔끔 미니멀: ① 자동 스킵 스위치 ② 상태(점·제목·설명) ③ 오늘 스킵 / 누적 스킵 ④ 초기화.
+- 유튜브 왼쪽 아래 상태 배지(`자동 스킵 · 켜짐`) 제거 — 상태는 툴바 아이콘을 눌러 확인해요.
+- 팝업은 초깔끔 미니멀: ① 자동 스킵 스위치 ② 상태 ③ 오늘 스킵 / 누적 스킵 ④ 초기화.
 - 자동 스킵 클릭·확인·자가 복구 로직은 v1.0.5와 동일해요.
-- 바뀐 파일: `manifest.json`(version `1.0.6`), `content.js`, `popup.js`. 나머지(`background.js`, `content.css`, `popup.html`, `popup.css`, 아이콘 3개)는 v1.0.5와 바이트 단위로 같아요.
 
 <details>
-<summary>PC Chrome 이전 버전 요약 (v1.0.0 ~ v1.0.5)</summary>
+<summary>이전 버전 요약 (v1.0.0 ~ v1.0.5)</summary>
 
-- **v1.0.5** — 팝업을 미니멀 UI로 정리(자동 스킵 스위치 + 상태 + 스킵 횟수 + 초기화만). 나머지 옵션 값은 잘 동작하던 값으로 고정.
-- **v1.0.4** — `chrome.debugger`로 클릭할 때 상단 안내 막대가 화면을 밀어내 영상이 일시정지되던 문제 수정: 디버거를 먼저 붙이고 → 버튼 위치를 다시 재고 → `elementFromPoint`로 정말 스킵 버튼인지 확인한 좌표만 클릭 → 바로 해제. 클릭 중 영상이 멈추면 스스로 재생을 재개해요.
-- **v1.0.3** — 유튜브가 자바스크립트 합성 클릭(`isTrusted: false`)을 무시해서, `chrome.debugger`로 진짜 마우스 클릭(`isTrusted: true`)을 보내도록 변경.
-- **v1.0.2** — 클릭 후 250/600/1000ms 시점에 실제로 광고가 넘어갔는지 확인된 경우에만 스킵 횟수 +1. 광고당 최대 3회 시도, 일시정지 중에는 자동 클릭 안 함.
-- **v1.0.1** — 동영상 창 안에서 재생되는 광고의 스킵 버튼만 대상으로 한정. 작은 배너 광고 자동 닫기 제거.
+- **v1.0.5** — 팝업을 미니멀 UI로 정리.
+- **v1.0.4** — 디버거 안내 막대가 화면을 밀어내 영상이 일시정지되던 문제 수정. **실제 Chrome에서 동작 확인.**
+- **v1.0.3** — `chrome.debugger`로 진짜 마우스 클릭(`isTrusted: true`) 전송.
+- **v1.0.2** — 실제로 광고가 넘어갔는지 확인된 경우에만 스킵 횟수 +1. 광고당 최대 3회 시도.
+- **v1.0.1** — 동영상 창 안 광고의 스킵 버튼만 대상으로 한정.
 - **v1.0.0** — 최초 버전.
 
 </details>
@@ -139,22 +127,19 @@
 
 ```text
 youtube-auto-skip/
-├── extension/                         # PC Chrome 확장 프로그램 v1.0.6 (Manifest V3) — 이 폴더를 그대로 불러오면 돼요
+├── extension/                  # PC Chrome 확장 프로그램 v1.0.6 (Manifest V3)
 │   ├── manifest.json
-│   ├── background.js                  # 서비스 워커 — chrome.debugger 진짜 클릭 (attach → click → detach)
-│   ├── content.js                     # 광고 감지 · 스킵 버튼 확인 · 클릭 · 반영 확인 · 자가 복구
+│   ├── background.js           # chrome.debugger 진짜 클릭 (attach → click → detach)
+│   ├── content.js              # 광고 감지 · 스킵 버튼 확인 · 클릭 · 반영 확인 · 자가 복구
 │   ├── content.css
-│   ├── popup.html / popup.css / popup.js   # 초깔끔 팝업 (스위치 · 상태 · 오늘/누적 스킵 · 초기화)
-│   └── icons/                         # icon16 · icon48 · icon128
+│   ├── popup.html / popup.css / popup.js
+│   └── icons/                  # icon16 · icon48 · icon128
 ├── assets/
-│   ├── promo-440x280.png              # 소개 카드 이미지 (440×280, 디자인 그래픽)
-│   └── overview-1280x800.png          # 기능 소개 그래픽 (1280×800, 목업 — 실제 화면 캡처 아님)
-├── INSTALL_GUIDE.md                   # 설치 안내서 + FAQ (한국어 / English)
-└── README.md                          # 이 문서
+│   ├── promo-440x280.png       # 소개 카드 이미지
+│   └── overview-1280x800.png   # 기능 소개 그래픽 (목업)
+├── INSTALL_GUIDE.md            # 설치 안내서 (한국어 / English)
+└── README.md                   # 이 문서
 ```
-
-> 📦 설치용 zip 파일은 **[Releases](https://github.com/eunh613/youtube-auto-skip/releases/latest)** 에 첨부되어 있어요.
-> (소스 폴더 `extension/`를 그대로 `chrome://extensions`에서 불러와도 똑같이 동작해요.)
 
 ---
 
@@ -162,11 +147,18 @@ youtube-auto-skip/
 
 **YouTube Auto Skip** is a free, 100% local **PC Chrome extension (v1.0.6)** that clicks the **Skip** button the moment it appears on **in-player YouTube ads**. It never touches banner ads, uses no microphone, requires no account, and sends **nothing** off your computer.
 
-| Platform | File | How |
-|---|---|---|
-| PC Chrome / Edge (Windows / macOS) | [`youtube-auto-skip-v1.0.6-free.zip`](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip) | Unzip → `chrome://extensions` → **Developer mode** ON → **Load unpacked** → select the `youtube-auto-skip` folder → press F5 on YouTube. |
+**Install (4 steps):**
+1. Unzip `youtube-auto-skip-v1.0.6-free.zip` → you get an unpacked `youtube-auto-skip` folder. Keep it somewhere permanent.
+2. Open `chrome://extensions` → turn on **Developer mode** (top right).
+3. Click **Load unpacked** (top left) → select the `youtube-auto-skip` folder.
+4. Press **F5** on any open YouTube tab. Done!
 
-- **Why `chrome.debugger`?** YouTube ignores synthetic JS clicks, so for a brief moment (≈0.4–0.6 s infobar, auto-detached within 3 s) the extension sends one trusted mouse click to the visible Skip button and reads nothing else.
-- See [`INSTALL_GUIDE.md`](INSTALL_GUIDE.md) for the full 4-step guide and FAQ.
+**Top 4 troubleshooting:**
+1. **`started debugging this browser` bar flashes during a skip** — normal. It shows for about 0.4–0.6 s only while a real click is sent to the Skip button, then disappears. Nothing leaves your computer.
+2. **Ads aren't skipped after install** — press **F5** on YouTube tabs opened before installing, and check the extension is on at `chrome://extensions`.
+3. **Can I delete the unzipped folder?** — No; deleting it turns the extension off.
+4. **Chrome shows “Disable developer mode extensions” on startup** — click **Cancel** (or Keep).
+
+See [`INSTALL_GUIDE.md`](INSTALL_GUIDE.md) for the same guide in both languages.
 
 <p align="center"><sub>무료 배포 · 0원 · Made with ❤️ for a quieter YouTube</sub></p>
