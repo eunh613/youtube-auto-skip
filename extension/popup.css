@@ -1,0 +1,317 @@
+/* YouTube Auto Skip — popup.css (v1.0.5) */
+
+:root {
+  --red: #ff0033;
+  --text: #17181b;
+  --muted: #6b7078;
+  --line: #e6e8ec;
+  --bg: #f5f6f8;
+  --card: #ffffff;
+  --green: #12b76a;
+  --amber: #f59e0b;
+  --warn: #f04438;
+  --gray: #9aa0a6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 320px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR",
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- 헤더 ---------- */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  flex: none;
+}
+
+.titles {
+  min-width: 0;
+}
+
+.titles h1 {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: -0.2px;
+}
+
+.titles p {
+  margin: 1px 0 0;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+/* ---------- 레이아웃 ---------- */
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px 12px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 11px 13px;
+}
+
+/* ---------- 자동 스킵 토글 ---------- */
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.toggle-text {
+  min-width: 0;
+}
+
+.toggle-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.2px;
+  line-height: 1.38;
+  word-break: keep-all;
+}
+
+.toggle-sub {
+  margin-top: 1px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.toggle-sub.on {
+  color: var(--red);
+  font-weight: 700;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 26px;
+  flex: none;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+  background: #d5d8de;
+  border-radius: 999px;
+  transition: background 0.16s ease;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  width: 20px;
+  height: 20px;
+  background: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.16s ease;
+}
+
+.switch input:checked + .slider {
+  background: var(--red);
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(18px);
+}
+
+.switch input:focus-visible + .slider {
+  outline: 2px solid rgba(255, 0, 51, 0.4);
+  outline-offset: 2px;
+}
+
+/* ---------- 상태 카드 ---------- */
+.status-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex: none;
+  background: var(--gray);
+}
+
+.dot-off {
+  background: var(--gray);
+}
+
+.dot-on {
+  background: var(--green);
+}
+
+.dot-listening {
+  background: var(--green);
+  animation: pulse-green 1.6s infinite;
+}
+
+.dot-waiting {
+  background: var(--amber);
+}
+
+.dot-warn {
+  background: var(--warn);
+}
+
+.status-texts {
+  flex: 1;
+  min-width: 0;
+}
+
+.status-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.1px;
+}
+
+.status-detail {
+  margin-top: 1px;
+  font-size: 11.5px;
+  color: var(--muted);
+  word-break: keep-all;
+}
+
+/* ---------- 스킵 횟수 ---------- */
+.stats-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.stat-box {
+  padding: 7px 8px 6px;
+  border-radius: 9px;
+  background: #f7f8fa;
+  text-align: center;
+}
+
+.stat-num {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--red);
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-cap {
+  margin-top: 1px;
+  font-size: 10.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.stats-foot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 4px;
+}
+
+.reset-stats-btn {
+  padding: 1px 2px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: color 0.12s ease, opacity 0.12s ease;
+}
+
+.reset-stats-btn:hover {
+  color: var(--text);
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.reset-stats-btn:active {
+  opacity: 0.65;
+}
+
+.reset-stats-btn:focus-visible {
+  outline: 2px solid rgba(255, 0, 51, 0.4);
+  outline-offset: 2px;
+}
+
+.reset-stats-btn.done {
+  color: #067647;
+  opacity: 1;
+  text-decoration: none;
+}
+
+@keyframes pulse-green {
+  0% {
+    box-shadow: 0 0 0 0 rgba(18, 183, 106, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(18, 183, 106, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(18, 183, 106, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slider,
+  .slider::before,
+  .reset-stats-btn {
+    transition: none;
+  }
+
+  .dot-listening {
+    animation: none;
+  }
+}

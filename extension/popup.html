@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Auto Skip</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <img class="logo" src="icons/icon48.png" alt="" width="30" height="30" />
+    <div class="titles">
+      <h1>YouTube Auto Skip</h1>
+      <p>동영상 광고 스킵 버튼 자동 클릭</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <div class="toggle-row">
+        <div class="toggle-text">
+          <div class="toggle-title">동영상 광고 스킵 버튼 뜨면 자동 클릭</div>
+          <div class="toggle-sub" id="autoSkipLabel">켜짐</div>
+        </div>
+        <label class="switch" title="자동 스킵 켜기/끄기">
+          <input type="checkbox" id="autoSkipToggle" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="status-row">
+        <span class="dot dot-off" id="statusDot"></span>
+        <div class="status-texts">
+          <div class="status-label" id="statusLabel">확인 중…</div>
+          <div class="status-detail" id="statusDetail">유튜브 탭 상태를 확인하고 있어요.</div>
+        </div>
+      </div>
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-num" id="statToday">0</div>
+          <div class="stat-cap">오늘 스킵</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statTotal">0</div>
+          <div class="stat-cap">누적 스킵</div>
+        </div>
+      </div>
+      <div class="stats-foot">
+        <button class="reset-stats-btn" id="resetStatsBtn" type="button" title="오늘·누적 스킵 횟수를 0으로 초기화">초기화</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

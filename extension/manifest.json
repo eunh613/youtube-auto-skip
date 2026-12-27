@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Auto Skip (자동·말로 스킵)",
+  "version": "1.0.6",
+  "description": "동영상 창 안에 재생되는 광고의 스킵 버튼이 뜨면 chrome.debugger의 진짜 마우스 클릭으로 자동으로 눌러 이어 보는 확장 프로그램 (배너·주변 광고는 건드리지 않음)",
+  "permissions": ["storage", "debugger"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "YouTube Auto Skip (자동·말로 스킵)",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
