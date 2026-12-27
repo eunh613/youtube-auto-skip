@@ -59,8 +59,14 @@
    왼쪽 위 **압축해제된 확장 프로그램을 로드합니다** 클릭 →
    풀린 **`youtube-auto-skip` 폴더** 선택.
 
+   ![압축해제된 확장 프로그램 로드 클릭](assets/step-3-load-unpacked.jpg)
+
+   ![설치된 YouTube Auto Skip 확인](assets/step-3-installed.jpg)
+
 4. **유튜브 새로고침**
    열려 있는 유튜브 탭에서 **F5** (맥: ⌘+R) → 끝! 🎉
+
+   ![유튜브 팝업에서 자동 스킵 활성화 확인](assets/step-4-popup-enabled.jpg)
 
 <a id="troubleshooting"></a>
 ### 🩹 자주 막히는 문제 TOP 4
@@ -145,7 +151,10 @@ youtube-auto-skip/
 │   └── icons/                  # icon16 · icon48 · icon128
 ├── assets/
 │   ├── promo-440x280.png       # 소개 카드 이미지
-│   └── overview-1280x800.png   # 기능 소개 그래픽 (목업)
+│   ├── overview-1280x800.png   # 기능 소개 그래픽 (목업)
+│   ├── step-3-load-unpacked.jpg # 실제 화면 — 압축해제된 확장 프로그램 로드 클릭 (3단계)
+│   ├── step-3-installed.jpg    # 실제 화면 — 확장 설치 확인 (3단계)
+│   └── step-4-popup-enabled.jpg # 실제 화면 — 팝업 자동 스킵 활성화 확인 (4단계)
 ├── INSTALL_GUIDE.md            # 설치 안내서 (한국어 / English)
 └── README.md                   # 이 문서
 ```
