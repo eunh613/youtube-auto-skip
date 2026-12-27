@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/promo-440x280.png" alt="YouTube Auto Skip v1.0.6" width="440">
-</p>
-
 <h1 align="center">YouTube Auto Skip</h1>
 
 <p align="center">
@@ -15,7 +11,8 @@
 
 <p align="center">
   <a href="#download"><b>⬇️ 다운로드</b></a> ·
-  <a href="#install"><b>🚀 설치 4단계</b></a> ·
+  <a href="#repo"><b>📂 저장소</b></a> ·
+  <a href="#install"><b>📘 설치 안내 전문</b></a> ·
   <a href="#troubleshooting"><b>🩹 자주 막히는 문제 TOP 4</b></a> ·
   <a href="#privacy"><b>🔒 개인정보</b></a>
 </p>
@@ -25,32 +22,29 @@
 <a id="download"></a>
 ## ⬇️ 다운로드
 
+### 👉 **[⬇️ youtube-auto-skip-v1.0.6-free.zip 바로 다운로드](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip)**
+
 | 받을 파일 | 크기 | 바로 받기 |
 |---|---:|---|
 | **`youtube-auto-skip-v1.0.6-free.zip`** (PC Chrome) | 37,510 bytes (약 37 KB) | **[⬇️ 다운로드](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip)** |
 
 > 💡 zip 안에는 실행 파일 10개와 설치 안내서(`INSTALL_GUIDE.md`)가 들어 있어요. 압축만 풀면 끝!
-> 모든 버전은 **[Releases](https://github.com/eunh613/youtube-auto-skip/releases/latest)** 에서 볼 수 있어요.
 
----
+<a id="repo"></a>
+### 📂 저장소 전체 보기
 
-## ✨ 미리 보기
-
-<img src="assets/overview-1280x800.png" alt="YouTube Auto Skip v1.0.6 기능 한눈에 보기 — 팝업 미리보기와 동작 3단계" width="880">
-
-<p align="center"><sub>※ 위 그림은 기능 소개용 <b>디자인 그래픽(목업)</b>이며 실제 화면 캡처가 아니에요. 실제 팝업도 같은 구성(자동 스킵 스위치 · 상태 · 오늘 스킵 / 누적 스킵 · 초기화)이에요.</sub></p>
-
-- ▶️ **동영상 창 안**의 광고에 **“건너뛰기(Skip)” 버튼이 실제로 누를 수 있게 뜨는 순간** 자동으로 눌러요.
-- 🚫 **배너 광고·옆 광고·피드 광고는 전혀 건드리지 않아요.** 오직 동영상 플레이어 안의 스킵 버튼만 눌러요.
-- ⏸️ 영상이 일시정지 중일 때, 또는 카운트다운 중인 버튼은 누르지 않아요.
-- 🔢 실제로 광고가 넘어갔는지 확인된 경우에만 `오늘 스킵` 횟수가 1 올라가요.
+> **저장소 주소 → [`https://github.com/eunh613/youtube-auto-skip`](https://github.com/eunh613/youtube-auto-skip)**
+>
+> 🏷️ 모든 버전은 **[Releases](https://github.com/eunh613/youtube-auto-skip/releases/latest)** 에서 볼 수 있어요.
 
 ---
 
 <a id="install"></a>
-## 🚀 설치 4단계
+## 📘 설치 안내 전문 (PC Chrome v1.0.6)
 
-**준비물**: 크롬 브라우저 + `youtube-auto-skip-v1.0.6-free.zip` 파일 하나
+> **준비물**: 크롬 브라우저 + 위에서 받은 `youtube-auto-skip-v1.0.6-free.zip` 파일 하나
+
+### 🚀 설치 4단계
 
 1. **zip 압축 풀기**
    받은 `youtube-auto-skip-v1.0.6-free.zip`을 우클릭 → **압축 풀기**.
@@ -68,12 +62,8 @@
 4. **유튜브 새로고침**
    열려 있는 유튜브 탭에서 **F5** (맥: ⌘+R) → 끝! 🎉
 
-> 📖 같은 내용을 `INSTALL_GUIDE.md`에도 정리해 두었어요.
-
----
-
 <a id="troubleshooting"></a>
-## 🩹 자주 막히는 문제 TOP 4
+### 🩹 자주 막히는 문제 TOP 4
 
 **1. 광고를 넘길 때 위에 `started debugging this browser` 막대가 잠깐 떠요.**
 정상이에요. 스킵 버튼에 **진짜 클릭**을 보내는 순간에만 약 **0.4~0.6초** 떴다가 자동으로 사라져요. 외부로 보내는 데이터는 없어요.
@@ -86,6 +76,25 @@
 
 **4. 크롬을 켤 때 “개발자 모드 확장 프로그램 사용 중지” 창이 떠요.**
 스토어 밖 확장이라 뜨는 기본 안내예요. **`취소`(또는 유지)**를 누르면 계속 쓸 수 있어요.
+
+> 📖 같은 내용을 저장소의 [`INSTALL_GUIDE.md`](https://github.com/eunh613/youtube-auto-skip/blob/main/INSTALL_GUIDE.md)에도 정리해 두었어요 (한국어 / English).
+
+---
+
+## ✨ 미리 보기
+
+<p align="center">
+  <img src="assets/promo-440x280.png" alt="YouTube Auto Skip v1.0.6" width="440">
+</p>
+
+<img src="assets/overview-1280x800.png" alt="YouTube Auto Skip v1.0.6 기능 한눈에 보기 — 팝업 미리보기와 동작 3단계" width="880">
+
+<p align="center"><sub>※ 위 그림은 기능 소개용 <b>디자인 그래픽(목업)</b>이며 실제 화면 캡처가 아니에요. 실제 팝업도 같은 구성(자동 스킵 스위치 · 상태 · 오늘 스킵 / 누적 스킵 · 초기화)이에요.</sub></p>
+
+- ▶️ **동영상 창 안**의 광고에 **“건너뛰기(Skip)” 버튼이 실제로 누를 수 있게 뜨는 순간** 자동으로 눌러요.
+- 🚫 **배너 광고·옆 광고·피드 광고는 전혀 건드리지 않아요.** 오직 동영상 플레이어 안의 스킵 버튼만 눌러요.
+- ⏸️ 영상이 일시정지 중일 때, 또는 카운트다운 중인 버튼은 누르지 않아요.
+- 🔢 실제로 광고가 넘어갔는지 확인된 경우에만 `오늘 스킵` 횟수가 1 올라가요.
 
 ---
 
@@ -146,6 +155,8 @@ youtube-auto-skip/
 ## 🇬🇧 English (short)
 
 **YouTube Auto Skip** is a free, 100% local **PC Chrome extension (v1.0.6)** that clicks the **Skip** button the moment it appears on **in-player YouTube ads**. It never touches banner ads, uses no microphone, requires no account, and sends **nothing** off your computer.
+
+**Download:** [`youtube-auto-skip-v1.0.6-free.zip`](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip) · **Repository:** [`eunh613/youtube-auto-skip`](https://github.com/eunh613/youtube-auto-skip)
 
 **Install (4 steps):**
 1. Unzip `youtube-auto-skip-v1.0.6-free.zip` → you get an unpacked `youtube-auto-skip` folder. Keep it somewhere permanent.
