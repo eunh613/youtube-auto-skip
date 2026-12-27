@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>유튜브 <u>동영상 창 안</u>에 재생되는 광고의 “건너뛰기” 버튼이 뜨는 순간, 자동으로 눌러 주는 무료 도구</b><br>
-  PC Chrome 확장 프로그램(v1.0.6) · iPad / iPhone Safari 사용자 스크립트(v1.2.0)
+  PC Chrome 확장 프로그램 (v1.0.6 · Windows / macOS)
 </p>
 
 <p align="center">
@@ -16,7 +16,6 @@
 <p align="center">
   <a href="#download"><b>⬇️ 다운로드</b></a> ·
   <a href="#install-chrome"><b>⚡ PC Chrome 설치 4단계</b></a> ·
-  <a href="#install-safari"><b>📱 iPad·iPhone Safari 설치</b></a> ·
   <a href="#privacy"><b>🔒 개인정보·안전</b></a> ·
   <a href="#changelog"><b>📝 변경 기록</b></a> ·
   <a href="#honest"><b>💬 정직한 안내</b></a>
@@ -30,11 +29,10 @@
 | 쓰는 기기 | 받을 파일 | 크기 | 바로 받기 |
 |---|---|---|---|
 | 💻 **PC Chrome · Edge** (Windows / macOS) | `youtube-auto-skip-v1.0.6-free.zip` | 40,221 bytes (약 39 KB) | **[⬇️ 다운로드](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip)** |
-| 📱 **iPad · iPhone Safari** (Userscripts 앱) | `youtube-auto-skip-safari.zip` (안에 `.user.js` 1개) | 12,432 bytes (약 12 KB) | **[⬇️ 다운로드](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-safari.zip)** |
 | 📦 전체 릴리스 목록 | 모든 버전과 파일 | — | **[Releases → v1.0.6](https://github.com/eunh613/youtube-auto-skip/releases/latest)** |
 
 > 💡 PC Chrome용 zip 안에는 실행 파일 10개와 설치 안내서(`INSTALL_GUIDE.md`)가 들어 있어요. 받는 대로 압축만 풀면 끝!
-> iPad·iPhone은 **공식 유튜브 앱**이 아니라 **Safari 웹 유튜브**에서 동작해요. (아래 [Safari 설치](#install-safari) 참고)
+> 이 확장은 **PC Chrome(또는 Edge) 전용**이에요.
 
 ---
 
@@ -74,29 +72,6 @@
 
 ---
 
-<a id="install-safari"></a>
-## 📱 iPad · iPhone Safari 설치 (Userscripts 앱)
-
-아이폰·아이패드의 **공식 유튜브 앱**은 보안 정책상 외부 스크립트가 화면의 버튼을 누를 수 없어요.
-대신 **Safari로 여는 유튜브(`youtube.com` / `m.youtube.com`)** + 무료 앱 **Userscripts**로 쓸 수 있어요.
-
-준비물: Safari · App Store에서 무료로 받는 **Userscripts**(Quoid) 앱 (iOS/iPadOS 15 이상) · `youtube-auto-skip-safari.user.js` 파일 하나.
-
-1️⃣ **Userscripts 설치** — App Store에서 **Userscripts** 설치 → 한 번 열어 주세요. (폴더가 자동으로 만들어져요)
-2️⃣ **Safari에서 확장 켜기** — `설정 → Safari → 확장 프로그램 → Userscripts` (iOS 18 이상은 `설정 → 앱 → Safari → 확장 프로그램 → Userscripts`)
-   - **Allow Extension** 켜기
-   - 권한에서 `youtube.com`(또는 모든 웹사이트)을 **Allow**로
-3️⃣ **스크립트 넣기** — 두 가지 방법 중 편한 쪽으로:
-   - **A. 파일로 넣기**: 다운로드한 `youtube-auto-skip-safari.zip` 압축을 풀어 `youtube-auto-skip-safari.user.js`를 **파일 앱 → Userscripts 폴더**에 옮기기
-   - **B. Safari에서 바로 설치**: Safari 주소창에 아래 주소를 열고 → 주소창의 확장 아이콘(또는 `AA`) → **Userscripts** → **Install Userscript** 누르기
-     `https://raw.githubusercontent.com/eunh613/youtube-auto-skip/main/safari/youtube-auto-skip-safari.user.js`
-4️⃣ **Safari에서 유튜브 열기** — `https://www.youtube.com` 을 **Safari**로 열고(홈 화면 웹앱 아이콘 말고 Safari!) 새로고침.
-5️⃣ **확인** — 주소창의 확장 아이콘 → **Userscripts** 를 열면 목록에 **YouTube Auto Skip (iPad Safari)** 가 보이고, 유튜브 영상의 광고가 시작되면 알아서 넘어가요.
-
-> ℹ️ 스크립트는 `@version 1.2.0`이며, 화면에 덧씌우는 버튼·배지가 **전혀 없어요.** 진행 상황은 Safari 웹 인스펙터 콘솔에만 한 줄로 남아요.
-
----
-
 <a id="privacy"></a>
 ## 🔒 개인정보와 안전 (정직한 안내)
 
@@ -109,7 +84,6 @@
   - 이때 확인하는 것은 **스킵 버튼의 위치뿐**이고, 페이지 내용·비밀번호·쿠키·방문 기록은 읽지 않아요.
   - 그 짧은 순간 크롬 맨 위에 **“⋯ started debugging this browser”** 안내 막대가 **약 0.4~0.6초** 나타났다가 사라져요. **정상 동작 표시**예요!
 - **동작 범위** — 유튜브 **동영상 창 안에서 재생되는 광고의 스킵 버튼만** 눌러요. 배너·주변 광고는 건드리지 않아요.
-- **Safari 스크립트(v1.2.0)** — 확장 API 없이 일반 웹 API만 써요(`@grant none`). 외부로 보내는 요청이 없고, 광고 중에만 배속·음소거를 잠깐 바꾸며 **광고가 끝나면 원래대로 되돌려요.**
 
 ---
 
@@ -122,25 +96,16 @@
 5. **자가 복구** — 클릭 중에 영상이 멈추면 스스로 재생을 다시 켜요. 버튼이 가려져 있으면 일반 클릭 → 광고 끝으로 넘기기(보조) 순서로 시도하고, 광고당 3번까지 시도 후에는 멈추고 알려 줘요.
 6. **팝업은 초깔끔 미니멀** — ① 자동 스킵 스위치 ② 상태(점·제목·설명) ③ 오늘 스킵 / 누적 스킵 ④ 작은 `초기화` 글자 버튼. 그게 다예요.
 
-### Safari 사용자 스크립트 v1.2.0은 뭐가 다른가요?
-
-- ⚡ **즉시 끝으로 점프 (v1.2.0)** — 광고가 재생 중이고 길이를 알 수 있으면 광고 끝 0.01초 전으로 `currentTime`을 옮겨 **약 0.1초 만에** 광고를 끝내요. (광고 하나당 최대 2회, 150ms 간격, 남은 시간이 0.25초보다 길 때만. 유튜브가 되돌리면 더 반복하지 않아요.)
-- ⏩ **16배속 + 임시 음소거 백업 (v1.1.0)** — 점프가 안 되면 광고 동안만 16배속(거부되면 8 → 4배속)으로 돌리고 음소거해요. 광고가 끝나거나 페이지를 떠나면 **보고 있던 배속·음소거 상태를 원래대로** 되돌려요.
-- 🖱️ **스킵 버튼 자동 클릭** — 필수 시청이 끝나 버튼이 누를 수 있는 상태가 되면 자동으로 눌러요. (카운트다운 중인 버튼은 누르지 않고, 일시정지 중에는 아무것도 하지 않아요.)
-- 👀 **광고 로드 즉시 반응** — `<video>`의 `loadedmetadata`·`playing` 이벤트를 구독하고, 광고 중에만 150ms 간격으로 확인해요. (평소엔 1000ms — 배터리 절약)
-- 🚫 **화면 덮개 없음** — 팝업·배지·토스트를 만들지 않아 영상 화면과 터치 영역을 가리지 않아요.
-
 ---
 
 <a id="honest"></a>
 ## 💬 정직한 안내 (검증 범위와 한계)
 
 - ✅ **PC Chrome v1.0.6**: 클릭·확인·자가 복구 엔진(v1.0.4)은 **실제 Chrome에서 동작이 확인**되었어요. v1.0.5는 팝업 정리, v1.0.6은 하단 상태 배지 제거만 바뀌었어요(동작 엔진 그대로). v1.0.6의 실행 파일은 매니페스트·문법 검사·패키지 무결성(`zipfile.testzip()`), 원본 소스와 바이트 단위 일치를 확인했어요.
-- ⚠️ **Safari 사용자 스크립트 v1.2.0**: 문법 검사·금지 API 0건(`chrome.*` / `GM_*` / `browser.*` 없음)·모의 DOM 시뮬레이션 **184/184 통과**까지 확인했지만, **실제 iPad/iPhone Safari에서의 라이브 테스트는 이 제작 환경에서 하지 못했어요.** 기기에서 다르게 동작하면 이슈로 알려 주세요.
 - ⚠️ **유튜브가 플레이어 구조를 크게 바꾸면** 잠시 동작하지 않을 수 있어요. 그때는 다음 업데이트를 기다려 주세요.
 - ℹ️ **스킵 버튼이 없는(건너뛸 수 없는) 광고**는 어쩔 수 없이 끝까지 재생돼요.
 - ℹ️ **크롬 웹스토어에 등록하지 않은(압축해제) 확장**이에요. 그래서 크롬을 새로 켤 때 “개발자 모드 확장 프로그램 사용 중지” 안내가 뜰 수 있는데, **“취소/유지”**를 누르면 그대로 쓸 수 있어요.
-- ℹ️ **공식 유튜브 앱(iOS/Android)에서는 쓸 수 없어요.** 브라우저(PC Chrome/Edge, iOS·iPadOS Safari)에서만 동작해요.
+- ℹ️ **PC Chrome(또는 Edge) 데스크톱 브라우저 전용이에요.**
 - ℹ️ 이 프로젝트는 YouTube·Google과 아무런 관련이 없는 **비공식 도구**예요. YouTube는 Google LLC의 상표예요.
 - 🔧 **도움 요청**: 동작이 이상하면 [Issues](https://github.com/eunh613/youtube-auto-skip/issues)에 기기·브라우저·상황을 적어 주세요.
 
@@ -168,12 +133,6 @@
 
 </details>
 
-### iPad · iPhone Safari 사용자 스크립트 — v1.2.0
-
-- **v1.2.0** — 광고가 재생 중이고 길이를 알 수 있으면 **광고 끝 0.01초 전으로 즉시 점프**(`currentTime = duration - 0.01`)해 약 0.1초 만에 광고를 끝내요. 광고 세션(`currentSrc`)당 최대 2회, 최소 150ms 간격, 남은 시간 0.25초 초과일 때만 시도하고, 유튜브가 되돌리면 더 반복하지 않고 16배속·임시 음소거로 마무리해요. `<video>`의 `loadedmetadata`·`playing` 이벤트를 구독하고, 광고 재생 중에만 확인 간격을 150ms로 줄였어요. (평소 1000ms — 배터리 절약)
-- **v1.1.0** — 광고 재생 중이면 임시로 **16배속(거부되면 8 → 4)** + **음소거**로 빠르게 넘기고, 광고 전 배속·음소거 상태는 광고가 끝나거나 페이지를 떠날 때 **원래대로 복원**. 스킵 버튼 자동 클릭, 카운트다운 버튼 무시, 일시정지 중 대기, 광고당 최대 3회 시도, 반영 확인 후에만 카운트.
-- **v1.0.0** — 최초 버전 (아이패드 Safari용 Userscripts 단독 스크립트).
-
 ---
 
 ## 📁 저장소 구성
@@ -187,8 +146,6 @@ youtube-auto-skip/
 │   ├── content.css
 │   ├── popup.html / popup.css / popup.js   # 초깔끔 팝업 (스위치 · 상태 · 오늘/누적 스킵 · 초기화)
 │   └── icons/                         # icon16 · icon48 · icon128
-├── safari/
-│   └── youtube-auto-skip-safari.user.js    # iPad/iPhone Safari용 Userscripts 스크립트 v1.2.0 (단독 파일)
 ├── assets/
 │   ├── promo-440x280.png              # 소개 카드 이미지 (440×280, 디자인 그래픽)
 │   └── overview-1280x800.png          # 기능 소개 그래픽 (1280×800, 목업 — 실제 화면 캡처 아님)
@@ -203,15 +160,13 @@ youtube-auto-skip/
 
 ## 🇬🇧 English (short)
 
-**YouTube Auto Skip** is a free, 100% local tool that clicks the **Skip** button the moment it appears on **in-player YouTube ads**. It never touches banner ads, uses no microphone in v1.0.6, requires no account, and sends **nothing** off your computer.
+**YouTube Auto Skip** is a free, 100% local **PC Chrome extension (v1.0.6)** that clicks the **Skip** button the moment it appears on **in-player YouTube ads**. It never touches banner ads, uses no microphone, requires no account, and sends **nothing** off your computer.
 
 | Platform | File | How |
 |---|---|---|
-| PC Chrome / Edge | [`youtube-auto-skip-v1.0.6-free.zip`](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip) | Unzip → `chrome://extensions` → **Developer mode** ON → **Load unpacked** → select the `youtube-auto-skip` folder → press F5 on YouTube. |
-| iPad / iPhone Safari | [`youtube-auto-skip-safari.zip`](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-safari.zip) | Install the free **Userscripts** app → enable it in Safari settings → add `youtube-auto-skip-safari.user.js` → open Safari YouTube. |
+| PC Chrome / Edge (Windows / macOS) | [`youtube-auto-skip-v1.0.6-free.zip`](https://github.com/eunh613/youtube-auto-skip/releases/download/v1.0.6/youtube-auto-skip-v1.0.6-free.zip) | Unzip → `chrome://extensions` → **Developer mode** ON → **Load unpacked** → select the `youtube-auto-skip` folder → press F5 on YouTube. |
 
 - **Why `chrome.debugger`?** YouTube ignores synthetic JS clicks, so for a brief moment (≈0.4–0.6 s infobar, auto-detached within 3 s) the extension sends one trusted mouse click to the visible Skip button and reads nothing else.
-- **Honest note:** the Safari userscript v1.2.0 (instant-end jump + 16x/mute backup) passed static checks and a mocked-DOM simulation (184/184), but was **not live-tested on a real iPad/iPhone** in the build environment.
 - See [`INSTALL_GUIDE.md`](INSTALL_GUIDE.md) for the full 4-step guide and FAQ.
 
 <p align="center"><sub>무료 배포 · 0원 · Made with ❤️ for a quieter YouTube</sub></p>
